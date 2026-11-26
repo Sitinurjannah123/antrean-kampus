@@ -11,7 +11,7 @@ di lingkungan kampus.
 |---|---|---|---|---|
 | 1 | Siti Nurjannah | 240131114 | Sitinurjannah123 | Ketua Tim |
 | 2 | Ali Akbar | 240131138 | aliakbar044q-sys | Anggota |
-| 3 | Fajar Samudera | 20131064 | fsamudera73-hub | Anggota |
+| 3 | Fajar Samudera | 240131064 | fsamudera73-hub | Anggota |
 | 4 | Muhammad Amin | 240131173 | prjct4amin-hub | Anggota |
 | 5 | Raubiah | 240131100 | ravbiah | Anggota |
 
