@@ -26,3 +26,5 @@ jadi Akan diperbarui setelah pengembangan aplikasi selesai.
 4. Setiap perubahan harus memiliki commit.
 5. Tidak memasukkan password, token, atau data rahasia
    ke dalam repository.
+## Kontribusi Ketua Tim
+Siti Nurjannah melakukan pengelolaan repository dan dokumentasi awal proyek.
