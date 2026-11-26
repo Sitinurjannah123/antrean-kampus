@@ -17,7 +17,7 @@ di lingkungan kampus.
 
 ## Petunjuk Menjalankan
 Petunjuk menjalankan aplikasi belum tersedia.
-Akan diperbarui setelah pengembangan aplikasi selesai.
+jadi Akan diperbarui setelah pengembangan aplikasi selesai.
 
 ## Aturan Kerja Tim
 1. Setiap anggota menggunakan akun Linux sendiri.
