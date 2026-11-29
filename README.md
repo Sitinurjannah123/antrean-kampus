@@ -28,3 +28,6 @@ jadi Akan diperbarui setelah pengembangan aplikasi selesai.
    ke dalam repository.
 ## Kontribusi Ketua Tim
 Siti Nurjannah melakukan pengelolaan repository dan dokumentasi awal proyek.
+
+## Kontribusi Anggota
+Muhammad Amin menyiapkan akses SSH, identitas Git, dan kunci VPS ke GitHub.
