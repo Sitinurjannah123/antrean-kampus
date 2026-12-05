@@ -14,11 +14,9 @@ di lingkungan kampus.
 | 3 | Fajar Samudera | 240131064 | fsamudera73-hub | Anggota |
 | 4 | Muhammad Amin | 240131173 | prjct4amin-hub | Anggota |
 | 5 | Raubiah | 240131100 | ravbiah | Anggota |
-| 6 | Raubiah | 240131100 | ravbiah | Anggota |
 ## Petunjuk Menjalankan
-Petunjuk menjalankan aplikasi belum tersedia.
-jadi Akan diperbarui setelah pengembangan aplikasi selesai.
-
+Petunjuk menjalankan aplikasi akan diperbarui
+setelah proses pengembangan aplikasi selesai.
 ## Aturan Kerja Tim
 1. Setiap anggota menggunakan akun Linux sendiri.
 2. Setiap anggota menggunakan identitas Git sendiri.
