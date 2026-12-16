@@ -1,0 +1,5 @@
+
+# Profil Mahasiswa 1
+Nama: Ali Akbar
+Peran: Anggota
+Hal yang ingin dipelajari: Git branching dan kolaborasi DevOps.
